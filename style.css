@@ -1,0 +1,33 @@
+body {
+    font-family: 'Roboto'
+    /* keluarga font */
+    font-size: 20px;
+    /* Ukuran font utama pada tag <p></p> */
+    background-color: beige;
+    /* Warna latar belakang laman web */
+    color: #3b2812;
+    /* Warna teks */
+}
+
+h1:hover {
+    color: #5e4227;
+    /* Warna tajuk (header)*/
+    font-size: 24px;
+    /* Ukuran font tajuk (header) */
+    font-family: Georgia, serif;
+    /* Keluarga font yang digunakan di tajuk (header) */
+    animation: color-change 3s infinite;
+}
+
+@keyframes color-change {
+    0% {
+        color: #ffe4c4;
+        font-size: 25px;
+    }
+    50% {
+        color: #bc8f8f;
+    }
+    100% {
+        color: #ddadaf;
+    }
+}
